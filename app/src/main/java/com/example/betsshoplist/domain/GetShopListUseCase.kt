@@ -1,7 +1,9 @@
 package com.example.betsshoplist.domain
 
-class GetShopListUseCase (val repository: ShopListRepository){
-    fun getShopList(){
+import androidx.lifecycle.LiveData
+
+class GetShopListUseCase (private val repository: ShopListRepository){
+    fun getShopList(): LiveData<List<ShopItem>>{
         return repository.getShopList()
     }
 }

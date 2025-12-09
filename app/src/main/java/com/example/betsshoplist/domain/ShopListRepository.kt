@@ -1,9 +1,11 @@
 package com.example.betsshoplist.domain
 
+import androidx.lifecycle.LiveData
+
 interface ShopListRepository {
-    fun addShopItem()
-    fun deleteShopItem()
-    fun editeShopItem()
-    fun getShopItem()
-    fun getShopList()
+    fun addShopItem(shopItem: ShopItem)
+    fun deleteShopItem(shopItem: ShopItem)
+    fun editeShopItem(shopItem: ShopItem)
+    fun getShopItem(shopItemId:Int)
+    fun getShopList(): LiveData<List<ShopItem>>
 }

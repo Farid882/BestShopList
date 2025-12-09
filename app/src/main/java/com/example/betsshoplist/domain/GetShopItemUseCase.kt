@@ -1,7 +1,7 @@
 package com.example.betsshoplist.domain
 
-class GetShopItemUseCase (val repository: ShopListRepository){
-    fun getShopItem(shopItem: ShopItem){
-       repository.getShopItem()
+class GetShopItemUseCase (private val repository: ShopListRepository){
+    fun getShopItem(shopItemId: Int): ShopItem{
+       repository.getShopItem(shopItemId)
     }
 }
